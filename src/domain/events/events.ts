@@ -1,5 +1,5 @@
-import { Product } from "../product/product"
-import { ProductId, StockLevel, Quantity } from "../product/types"
+import { Product } from "../product/product.js"
+import { ProductId, StockLevel, Quantity } from "../product/types.js"
 
 // When a product is created
 export type ProductCreatedEvent = {

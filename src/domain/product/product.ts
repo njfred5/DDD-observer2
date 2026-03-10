@@ -1,4 +1,4 @@
-import { ProductId, ProductName, PriceNumber, StockLevel } from "./types"
+import { ProductId, ProductName, PriceNumber, StockLevel } from "./types.js"
 
 export type Product = {
     id: ProductId

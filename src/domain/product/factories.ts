@@ -1,6 +1,6 @@
 import { ProductId, ProductName, PriceNumber, StockLevel, Quantity } from "./types"
-import { Product } from "./product"
-import { emitEvent } from "../../infrastructure/observers/observer"
+import { Product } from "./product.js"
+import { emitEvent } from "../../infrastructure/observers/observer.js"
 
 // PRICE
 export function createPrice(value: number): PriceNumber {
